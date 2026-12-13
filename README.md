@@ -13,13 +13,13 @@ Always happy to connect — reach me at [rvira84@gmail.com](mailto:rvira84@gmail
 <!--START_SECTION:waka-->
 
 ```txt
-From: 5 December 2026 - To: 12 December 2026
+From: 6 December 2026 - To: 13 December 2026
 
-Other                               ████████░░░░░░░░░░░░░░░░░   31.65 %
-Python                              ██████░░░░░░░░░░░░░░░░░░░   24.87 %
-Markdown                            █████▒░░░░░░░░░░░░░░░░░░░   21.96 %
-TeX                                 ████░░░░░░░░░░░░░░░░░░░░░   17.46 %
-TypeScript                          ▒░░░░░░░░░░░░░░░░░░░░░░░░   02.19 %
+Other                               ████████░░░░░░░░░░░░░░░░░   32.87 %
+Markdown                            ███████░░░░░░░░░░░░░░░░░░   27.52 %
+Python                              ████▒░░░░░░░░░░░░░░░░░░░░   17.95 %
+TeX                                 ███░░░░░░░░░░░░░░░░░░░░░░   12.60 %
+HTML                                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.84 %
 ```
 
 <!--END_SECTION:waka-->
