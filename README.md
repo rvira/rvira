@@ -6,7 +6,7 @@
 - 🌱 I am currently working with Python, TypeScript, Elixir, LangGraph, and Kubernetes
 - 🎨 I am the creator of [CardWise AI](https://github.com/rvira/cardwise-ai), a retrieval-augmented agentic financial advisor
 
-Always happy to connect — reach me at [rvira84@gmail.com](mailto:rvira84@gmail.com) or on [LinkedIn](https://linkedin.com/in/rishabh-vira).
+Always happy to connect - reach me at [rvira84@gmail.com](mailto:rvira84@gmail.com) or on [LinkedIn](https://linkedin.com/in/rishabh-vira).
 
 ---
 ### 📊 Recent development breakdown
